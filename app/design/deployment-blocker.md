@@ -1,0 +1,2 @@
+# Sion Rebound deployment blocked — 2026-11-13
+Commit 08df5a3 was pushed but NOT deployed. Automatic platform scan rejected FC Sion brand assets/crest/trade dress (app/public/assets/club.svg) for implied affiliation without demonstrated permission. No bypass attempted. Existing public build remains unchanged. No public scoring tests of the revised game performed. Locally: all 40 arenas have winning trajectories, actual training plus arenas1/2 complete, pause/menu and small DE/FR layouts pass. Platform-approved brand authorization resolution required.

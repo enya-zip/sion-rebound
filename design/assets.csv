@@ -1,0 +1,11 @@
+id,role,type,description,size/ratio,style line ref,source
+cover,launch and menu background,image,stadium ball hero,2k 2:3,STYLE,generate
+social,sharing cover,image,stadium ball hero wide,2k 3:2,STYLE,generate
+stadium,gameplay perimeter backdrop,image,red white stadium,1k 9:16,STYLE,generate
+ball,rotating gameplay ball,image,ivory leather football,1k 1:1,STYLE,generate
+keeper,animated goalkeeper sprite,image,amber goalkeeper overhead,1k 1:1,STYLE,generate
+defender,defender collision sprite,image,navy defender overhead,1k 1:1,STYLE,generate
+music,menu and gameplay music,audio,energetic stadium breakbeat,30s,AUDIO,generate
+kick,ball launch impact,audio,leather football kick,1s,AUDIO,generate
+bounce,band impact,audio,football metal rebound,1s,AUDIO,generate
+goal,goal celebration,audio,football crowd cheer,4s,AUDIO,generate
